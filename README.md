@@ -15,7 +15,7 @@ Company, role, organization, project-catalog administration, proposal review, as
 
 The server fixes the agent identity outside model arguments (default `main`, override with `CLAWCLIP_AGENT_ID`). It reads the matching `token` from `~/.config/clawclip/agent-credentials.json`, or from `CLAWCLIP_AGENT_CREDENTIALS_FILE` when configured. Alternatively, `CLAWCLIP_API_TOKEN` can supply a token directly from the process environment.
 
-Credential files must be regular files, no larger than 256 KiB, and inaccessible to group/other users on Unix (normally mode `0600`). The file's token is never logged or returned by a tool. Use an agent credential onlyânever a reviewer credential or Gateway token. The Core remains the authorization boundary and must map this token to the same fixed agent ID.
+Credential files must be regular files, no larger than 256 KiB, and inaccessible to group/other users on Unix (normally mode `0600`). The file's token is never logged or returned by a tool. Use an agent credential only—never a reviewer credential or Gateway token. The Core remains the authorization boundary and must map this token to the same fixed agent ID.
 
 The server defaults to `http://127.0.0.1:4317`. Plain HTTP is accepted only for loopback; a remote Core must use HTTPS. Redirects are rejected, requests time out after 10 seconds, and responses are size-bounded. This server is designed for a local stdio process, not internet exposure.
 
@@ -41,9 +41,12 @@ The Core currently provides only agent task listing and proposal submission. Thi
 
 ## License
 
-This repository version is licensed under the PolyForm Noncommercial License 1.0.0; see [LICENSE](./LICENSE).
+Dual-licensed — choose either:
 
-Earlier revisions remain subject to the licenses under which they were offered. This change does not revoke rights already granted.
+- [PolyForm Noncommercial License 1.0.0](LICENSE) — free for noncommercial use; commercial use requires separate permission from the copyright holder.
+- [MIT License](LICENSE-MIT) — permissive alternative.
+
+Copyright (c) 2026 Sven Hotzkow. Dependencies retain their own licenses.
 ## Local verification
 
 ```sh
@@ -51,8 +54,3 @@ node --check server.mjs
 node --check index.mjs
 openclaw plugins validate --root . --entry ./index.mjs
 ```
-<<<END_EXTERNAL_UNTRUSTED_CONTENT id="5169af5fcc64214c">>>
-
-## Licensing
-
-Noncommercial use is permitted under the [PolyForm Noncommercial License 1.0.0](LICENSE). Commercial use requires a separate written license from Sven Hotzkow. See [LICENSE-COMMERCIAL.md](LICENSE-COMMERCIAL.md) for how to request one; commercial use is not authorized until approval is confirmed in writing.
