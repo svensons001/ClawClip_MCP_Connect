@@ -41,8 +41,12 @@ The Core currently provides only agent task listing and proposal submission. Thi
 
 ## License
 
-This project is licensed under the MIT License; see [LICENSE](./LICENSE). The license grant applies to copies recipients obtain regardless of repository visibility; access to the repository itself is governed separately.
+Dual-licensed — choose either:
 
+- [PolyForm Noncommercial License 1.0.0](LICENSE) — free for noncommercial use; commercial use requires separate permission from the copyright holder.
+- [MIT License](LICENSE-MIT) — permissive alternative.
+
+Copyright (c) 2026 Sven Hotzkow. Dependencies retain their own licenses.
 ## Local verification
 
 ```sh
