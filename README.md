@@ -41,12 +41,10 @@ The Core currently provides only agent task listing and proposal submission. Thi
 
 ## License
 
-Dual-licensed — choose either:
-
-MIT License - Copyright (c) 2026 Sven Hotzkow
 MIT License - Copyright (c) 2026 Sven Hotzkow
 
-Copyright (c) 2026 Sven Hotzkow. Dependencies retain their own licenses.
+See [LICENSE](LICENSE) for the full text.
+
 ## Local verification
 
 ```sh
